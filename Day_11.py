@@ -157,3 +157,11 @@ def calculate_range(list):
     range = max - min
     return range
 print(calculate_range(cal))
+
+def greet(name):
+    name = name
+    if name is None:
+        print("Hello, guest!")
+    else: print(f"Hello, {name}")
+print(greet('kyle'))
+
